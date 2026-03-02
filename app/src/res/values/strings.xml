@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Color Trigger</string>
+    <string name="accessibility_service_description">Enables automatic swiping to detected color targets. Required for the app to perform swipe gestures.</string>
+</resources>
